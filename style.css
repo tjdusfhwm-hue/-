@@ -1,0 +1,38 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #f3f0fa;
+  color: #24203b;
+  font: 1rem/1.5 system-ui, "Malgun Gothic", sans-serif;
+}
+main { width: min(960px, calc(100% - 32px)); margin: 40px auto; }
+header { padding: 28px; background: #322554; color: white; border-radius: 20px; }
+h1, h2, p { margin: 0; }
+h1 { font-size: clamp(2rem, 6vw, 3rem); letter-spacing: -.05em; }
+header p { color: #e6dafa; margin-top: 6px; }
+.panel { background: white; padding: 22px; margin-top: 16px; border-radius: 16px; border: 1px solid #e1daed; min-width: 0; }
+h2 { font-size: 1.16rem; margin-bottom: 14px; }
+h2 span { color: #5a457e; padding: 2px 8px; border-radius: 12px; background: #f0eafa; font-size: .9rem; }
+form { display: grid; grid-template-columns: 1fr minmax(150px, .5fr) auto; gap: 12px; align-items: end; }
+label { display: grid; gap: 5px; font-weight: 600; min-width: 0; }
+input, button { font: inherit; border-radius: 8px; min-height: 44px; }
+input { border: 1px solid #a49ab3; background: #fff; color: inherit; padding: 8px; width: 100%; }
+button { border: 1px solid transparent; background: #563790; color: white; padding: 8px 14px; cursor: pointer; }
+button:hover { background: #432970; }
+:focus-visible { outline: 3px solid #7143b4; outline-offset: 3px; }
+[aria-invalid="true"] { border-color: #a3254b; }
+#message:not(:empty) { margin-top: 10px; color: #4c3676; }
+#message.error { color: #972541; }
+.lists { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+ul { list-style: none; padding: 0; margin: 0; }
+li { display: flex; justify-content: space-between; align-items: center; gap: 12px; border-top: 1px solid #eae4f0; padding: 12px 0; }
+li:last-child { padding-bottom: 0; }
+li strong { overflow-wrap: anywhere; display: block; }
+li button { flex-shrink: 0; }
+time, .empty, footer { color: #625871; font-size: .92rem; }
+footer { margin-top: 20px; }
+@media (max-width: 600px) {
+  main { margin: 20px auto; }
+  form, .lists { grid-template-columns: 1fr; }
+  .lists { gap: 0; }
+}

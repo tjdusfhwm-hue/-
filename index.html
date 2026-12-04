@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>과제 한눈에</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>과제 한눈에</h1>
+      <p>마감이 가까운 과제부터 확인하세요.</p>
+    </header>
+    <section aria-labelledby="add-title" class="panel">
+      <h2 id="add-title">과제 등록</h2>
+      <form id="task-form" novalidate>
+        <label>과제명<input id="task-name" required maxlength="100" placeholder="예) 발표 자료 제출"></label>
+        <label>마감일<input id="due-date" type="date" required max="9999-12-31"></label>
+        <button type="submit">등록</button>
+      </form>
+      <p id="message" role="status" aria-live="polite"></p>
+    </section>
+    <div class="lists">
+      <section class="panel" aria-labelledby="pending-title">
+        <h2 id="pending-title" tabindex="-1">할 과제 <span id="pending-count"></span></h2>
+        <p id="pending-empty" class="empty">할 과제가 없습니다.</p>
+        <ul id="pending-list"></ul>
+      </section>
+      <section class="panel" aria-labelledby="done-title">
+        <h2 id="done-title" tabindex="-1">완료한 과제 <span id="done-count"></span></h2>
+        <p id="done-empty" class="empty">완료한 과제가 없습니다.</p>
+        <ul id="done-list"></ul>
+      </section>
+    </div>
+    <footer>과제는 이 브라우저에 저장됩니다.</footer>
+  </main>
+</body>
+</html>
